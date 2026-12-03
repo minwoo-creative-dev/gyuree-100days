@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<defs><radialGradient id="g" cx=".3" cy=".22" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1000" height="1000" fill="#DEEAF2"/>
+<rect width="1000" height="1000" fill="url(#g)"/>
+<circle cx="500" cy="470" r="310" fill="#BCD5E5" opacity=".45"/>
+<path d="M488.2 234.4V540.7" stroke="#86AECA" stroke-width="14.7" stroke-linecap="round"/>
+<path d="M511.8 258L676.7 505.3H511.8Z" fill="#BCD5E5"/>
+<path d="M464.7 305.1L358.6 505.3H464.7Z" fill="#fff" opacity=".9"/>
+<path d="M288 540.7H712L653.1 629H346.9Z" fill="#86AECA"/>
+<path d="M229.1 682q47.1 -29.4 94.2 0t94.2 0t94.2 0t94.2 0t94.2 0t94.2 0" fill="none" stroke="#86AECA" stroke-width="14.7" stroke-linecap="round" opacity=".5"/>
+<text x="500" y="936" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="8" fill="#86AECA" opacity=".8">PHOTO 11</text>
+</svg>

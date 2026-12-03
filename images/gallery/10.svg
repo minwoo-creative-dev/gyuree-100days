@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+<defs><radialGradient id="g" cx=".3" cy=".22" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="1200" fill="#E5EDDF"/>
+<rect width="900" height="1200" fill="url(#g)"/>
+<circle cx="450" cy="564" r="279" fill="#C4D6BD" opacity=".45"/>
+<g fill="#8FAE87"><ellipse cx="368" cy="622.6" rx="58.6" ry="99.6" transform="rotate(-8 368 622.6)"/><circle cx="409" cy="476.1" r="24.6"/><circle cx="382.6" cy="458.5" r="21.1"/><circle cx="356.3" cy="464.4" r="18.7"/><circle cx="332.8" cy="482" r="16.4"/><circle cx="315.2" cy="511.3" r="14.1"/></g><g fill="#8FAE87"><ellipse cx="532" cy="528.8" rx="58.6" ry="99.6" transform="rotate(8 532 528.8)"/><circle cx="491" cy="382.4" r="24.6"/><circle cx="517.4" cy="364.8" r="21.1"/><circle cx="543.7" cy="370.7" r="18.7"/><circle cx="567.2" cy="388.2" r="16.4"/><circle cx="584.8" cy="417.5" r="14.1"/></g>
+<text x="450" y="1136" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="8" fill="#8FAE87" opacity=".8">PHOTO 10</text>
+</svg>

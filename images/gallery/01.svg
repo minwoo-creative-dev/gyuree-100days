@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+<defs><radialGradient id="g" cx=".3" cy=".22" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="1200" fill="#F9E3D7"/>
+<rect width="900" height="1200" fill="url(#g)"/>
+<circle cx="450" cy="564" r="279" fill="#F6C6B2" opacity=".45"/>
+<g>
+  <path d="M450 686.8 C383 795.6 517 912.8 438.8 1049.5" fill="none" stroke="#EE9E85" stroke-width="6.7" stroke-linecap="round" opacity=".55"/>
+  <ellipse cx="450" cy="452.4" rx="167.4" ry="206.5" fill="#EE9E85"/>
+  <path d="M424.9 686.8 L475.1 686.8 L450 653.3Z" fill="#EE9E85"/>
+  <ellipse cx="383" cy="373.9" rx="26.8" ry="57.8" fill="#fff" opacity=".45" transform="rotate(-24 383 373.9)"/>
+</g>
+<text x="450" y="1136" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="8" fill="#EE9E85" opacity=".8">PHOTO 01</text>
+</svg>

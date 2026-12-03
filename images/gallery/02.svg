@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+<defs><radialGradient id="g" cx=".3" cy=".22" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="1200" fill="#FAF0D3"/>
+<rect width="900" height="1200" fill="url(#g)"/>
+<circle cx="450" cy="564" r="279" fill="#F3DC9A" opacity=".45"/>
+<polygon points="450,363.1 503.1,490.9 641,501.9 536,591.9 568.1,726.5 450,654.4 331.9,726.5 364,591.9 259,501.9 396.9,490.9" fill="#E7BE5C" stroke="#E7BE5C" stroke-width="40.2" stroke-linejoin="round" opacity="1"/><polygon points="684.4,324.1 694.7,348.9 721.5,351 701.1,368.6 707.3,394.7 684.4,380.7 661.4,394.7 667.6,368.6 647.2,351 674,348.9" fill="#E7BE5C" stroke="#E7BE5C" stroke-width="7.8" stroke-linejoin="round" opacity="0.6"/><polygon points="204.5,703.5 211.9,721.2 231,722.8 216.4,735.3 220.9,754 204.5,744 188.1,754 192.5,735.3 177.9,722.8 197.1,721.2" fill="#E7BE5C" stroke="#E7BE5C" stroke-width="5.6" stroke-linejoin="round" opacity="0.5"/>
+<text x="450" y="1136" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="8" fill="#E7BE5C" opacity=".8">PHOTO 02</text>
+</svg>

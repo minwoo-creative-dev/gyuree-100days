@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<defs><radialGradient id="g" cx=".3" cy=".22" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1000" height="1000" fill="#E5EDDF"/>
+<rect width="1000" height="1000" fill="url(#g)"/>
+<circle cx="500" cy="470" r="310" fill="#C4D6BD" opacity=".45"/>
+<g fill="#8FAE87"><circle cx="636.4" cy="470" r="102.3"/><circle cx="568.2" cy="588.1" r="102.3"/><circle cx="431.8" cy="588.1" r="102.3"/><circle cx="363.6" cy="470" r="102.3"/><circle cx="431.8" cy="351.9" r="102.3"/><circle cx="568.2" cy="351.9" r="102.3"/></g><circle cx="500" cy="470" r="81.8" fill="#F3D27A"/><g fill="#C4D6BD"><circle cx="785.2" cy="680.8" r="37.2"/><circle cx="760.4" cy="723.8" r="37.2"/><circle cx="710.8" cy="723.8" r="37.2"/><circle cx="686" cy="680.8" r="37.2"/><circle cx="710.8" cy="637.8" r="37.2"/><circle cx="760.4" cy="637.8" r="37.2"/></g><circle cx="735.6" cy="680.8" r="29.8" fill="#fff"/>
+<text x="500" y="936" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="8" fill="#8FAE87" opacity=".8">PHOTO 06</text>
+</svg>

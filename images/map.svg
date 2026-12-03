@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+  <!-- 바탕(인도) -->
+  <rect width="720" height="540" fill="#F7F0E4"/>
+
+  <!-- 블록 -->
+  <g fill="#EFE5D4">
+    <rect x="22" y="22" width="150" height="278" rx="14"/>
+    <rect x="250" y="22" width="292" height="278" rx="14"/>
+    <rect x="22" y="388" width="150" height="130" rx="14"/>
+    <rect x="250" y="388" width="448" height="130" rx="14"/>
+  </g>
+
+  <!-- 공원 -->
+  <rect x="604" y="22" width="94" height="278" rx="14" fill="#DCE7D4"/>
+  <g fill="#C6D8BC">
+    <circle cx="630" cy="52" r="15"/><circle cx="670" cy="74" r="18"/>
+    <circle cx="636" cy="110" r="17"/><circle cx="676" cy="132" r="14"/>
+    <circle cx="628" cy="160" r="14"/><circle cx="666" cy="184" r="17"/>
+    <circle cx="634" cy="216" r="15"/>
+  </g>
+  <g fill="#B4CAA9">
+    <circle cx="676" cy="232" r="11"/><circle cx="650" cy="88" r="8"/><circle cx="652" cy="150" r="9"/>
+  </g>
+  <text x="651" y="281" text-anchor="middle" font-size="15" fill="#7F9A78">OO공원</text>
+
+  <!-- 도로 -->
+  <g fill="#FFFFFF" stroke="#E8DCCB" stroke-width="2">
+    <rect x="560" y="-4" width="26" height="322"/>
+    <rect x="-4" y="316" width="728" height="56"/>
+    <rect x="188" y="-4" width="46" height="548"/>
+  </g>
+  <rect x="189" y="317" width="44" height="54" fill="#FFFFFF"/>
+  <rect x="561" y="314" width="24" height="4" fill="#FFFFFF"/>
+  <line x1="0" y1="344" x2="188" y2="344" stroke="#F0E6D7" stroke-width="3" stroke-dasharray="16 14"/>
+  <line x1="234" y1="344" x2="720" y2="344" stroke="#F0E6D7" stroke-width="3" stroke-dasharray="16 14"/>
+
+  <!-- 도로명 -->
+  <g fill="#BCAB94" font-size="18" letter-spacing="2">
+    <text x="640" y="350" text-anchor="middle">OO대로</text>
+    <text transform="translate(217 120) rotate(-90)" text-anchor="middle">OO로</text>
+  </g>
+  <text transform="translate(578 80) rotate(-90)" text-anchor="middle" fill="#BCAB94" font-size="14" letter-spacing="1">OO길</text>
+
+  <!-- 주변 건물 -->
+  <g fill="#E4D6C0">
+    <rect x="82" y="152" width="30" height="30" rx="7"/>
+    <rect x="82" y="426" width="30" height="30" rx="7"/>
+    <rect x="525" y="420" width="30" height="30" rx="7"/>
+    <rect x="290" y="64" width="30" height="30" rx="7"/>
+  </g>
+  <g fill="#A8998A" font-size="15" text-anchor="middle">
+    <text x="97" y="206">OO은행</text>
+    <text x="97" y="480">편의점</text>
+    <text x="540" y="474">OO타워</text>
+    <text x="305" y="118">카페</text>
+  </g>
+
+  <!-- 나침반 -->
+  <g transform="translate(60 62)">
+    <circle r="22" fill="#FFFDF9" stroke="#E4D6C0" stroke-width="2"/>
+    <path d="M0 -15 L6 0 L0 -3 L-6 0 Z" fill="#E0896E"/>
+    <path d="M0 15 L6 0 L0 3 L-6 0 Z" fill="#D9CBB7"/>
+  </g>
+  <text x="60" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#B3A598" font-family="Georgia,serif">N</text>
+
+  <!-- 도보 경로 -->
+  <path d="M262 308 H442 V292" fill="none" stroke="#E0896E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11"/>
+  <path d="M434 298 L442 288 L450 298" fill="none" stroke="#E0896E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(306 236)">
+    <rect x="-42" y="-16" width="84" height="32" rx="16" fill="#FFFDF9" stroke="#E0896E" stroke-width="2"/>
+    <text y="6" text-anchor="middle" font-size="15" font-weight="700" fill="#C96F55">도보 3분</text>
+  </g>
+
+  <!-- 예식 장소 건물 -->
+  <rect x="356" y="150" width="172" height="132" rx="14" fill="#FBE3D8" stroke="#E0896E" stroke-width="3"/>
+  <text x="442" y="214" text-anchor="middle" font-size="25" font-weight="800" fill="#4A3E35">OO호텔</text>
+  <text x="442" y="246" text-anchor="middle" font-size="17" font-weight="600" fill="#C96F55">2F 가든홀</text>
+
+  <!-- 위치 핀 -->
+  <ellipse cx="442" cy="150" rx="14" ry="4" fill="#4A3E35" opacity=".14"/>
+  <path d="M442 148 C436 133 412 122 412 96 A30 30 0 1 1 472 96 C472 122 448 133 442 148 Z" fill="#E0896E"/>
+  <circle cx="442" cy="96" r="17" fill="#FFFDF9"/>
+  <path transform="translate(442 97)" d="M0 7 C-9 1 -11 -4 -8 -8 C-5 -11.5 -1 -10 0 -6.5 C1 -10 5 -11.5 8 -8 C11 -4 9 1 0 7 Z" fill="#E0896E"/>
+
+  <!-- 주차 -->
+  <g transform="translate(573 226)">
+    <rect x="-15" y="-15" width="30" height="30" rx="8" fill="#7D9BBE"/>
+    <text y="7" text-anchor="middle" font-size="19" font-weight="800" fill="#FFFFFF" font-family="Arial,sans-serif">P</text>
+  </g>
+  <text x="573" y="262" text-anchor="middle" font-size="13" font-weight="700" fill="#7D9BBE">주차</text>
+
+  <!-- 버스 정류장 -->
+  <g transform="translate(440 380)">
+    <rect x="-17" y="-14" width="34" height="28" rx="8" fill="#8FB09A"/>
+    <rect x="-9" y="-8" width="18" height="13" rx="3" fill="#FFFFFF"/>
+    <rect x="-6" y="-5" width="12" height="4" rx="1" fill="#8FB09A"/>
+    <circle cx="-5" cy="9" r="2" fill="#FFFFFF"/><circle cx="5" cy="9" r="2" fill="#FFFFFF"/>
+  </g>
+  <text x="440" y="418" text-anchor="middle" font-size="14" fill="#85766A">OO정류장</text>
+
+  <!-- 지하철역 -->
+  <g transform="translate(137 344)">
+    <rect x="-44" y="-18" width="88" height="36" rx="18" fill="#FFFDF9" stroke="#5E8C6A" stroke-width="2.5"/>
+    <text y="7" text-anchor="middle" font-size="19" font-weight="800" fill="#4A3E35">OO역</text>
+  </g>
+  <g transform="translate(211 344)">
+    <circle r="22" fill="#5E8C6A" stroke="#FFFFFF" stroke-width="4"/>
+    <rect x="-8" y="-11" width="16" height="15" rx="4" fill="#FFFFFF"/>
+    <rect x="-5.5" y="-8" width="11" height="5" rx="1.5" fill="#5E8C6A"/>
+    <circle cx="-4" cy="0.5" r="1.5" fill="#5E8C6A"/><circle cx="4" cy="0.5" r="1.5" fill="#5E8C6A"/>
+    <path d="M-5 6 L-8 11 M5 6 L8 11" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 출구 -->
+  <circle cx="248" cy="306" r="13" fill="#F3C24E" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="248" y="312" text-anchor="middle" font-size="16" font-weight="800" fill="#3A2E1F" font-family="Arial,sans-serif">3</text>
+  <text x="266" y="290" font-size="14" font-weight="600" fill="#85766A">3번 출구</text>
+</svg>

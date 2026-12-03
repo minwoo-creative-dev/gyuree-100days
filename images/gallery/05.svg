@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+<defs><radialGradient id="g" cx=".3" cy=".22" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="1200" fill="#ECE5F2"/>
+<rect width="900" height="1200" fill="url(#g)"/>
+<circle cx="450" cy="564" r="279" fill="#D4C9E6" opacity=".45"/>
+<path transform="rotate(-18 483.5 564)" d="M483.5 363.1A200.9 200.9 0 1 0 483.5 764.9A110.5 200.9 0 0 1 483.5 363.1Z" fill="#A592C6"/><polygon points="639.7,391 647.1,408.8 666.3,410.3 651.7,422.8 656.1,441.5 639.7,431.5 623.3,441.5 627.8,422.8 613.2,410.3 632.3,408.8" fill="#A592C6" stroke="#A592C6" stroke-width="5.6" stroke-linejoin="round" opacity="0.7"/><polygon points="673.2,656.1 678.4,668.5 691.8,669.6 681.6,678.3 684.7,691.4 673.2,684.4 661.7,691.4 664.8,678.3 654.6,669.6 668,668.5" fill="#A592C6" stroke="#A592C6" stroke-width="3.9" stroke-linejoin="round" opacity="0.5"/>
+<text x="450" y="1136" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="8" fill="#A592C6" opacity=".8">PHOTO 05</text>
+</svg>

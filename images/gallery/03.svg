@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+<defs><radialGradient id="g" cx=".3" cy=".22" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="1200" fill="#DEEAF2"/>
+<rect width="900" height="1200" fill="url(#g)"/>
+<circle cx="450" cy="564" r="279" fill="#BCD5E5" opacity=".45"/>
+<g fill="#fff" opacity="0.95">
+  <ellipse cx="450" cy="608.6" rx="293" ry="99.6"/>
+  <circle cx="332.8" cy="573.5" r="99.6"/>
+  <circle cx="485.2" cy="526.6" r="140.6"/>
+  <circle cx="625.8" cy="596.9" r="82"/>
+</g><g fill="#fff" opacity="0.7">
+  <ellipse cx="617.4" cy="363.1" rx="111.6" ry="37.9"/>
+  <circle cx="572.8" cy="349.7" r="37.9"/>
+  <circle cx="630.8" cy="331.9" r="53.6"/>
+  <circle cx="684.4" cy="358.7" r="31.2"/>
+</g>
+<text x="450" y="1136" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="8" fill="#86AECA" opacity=".8">PHOTO 03</text>
+</svg>

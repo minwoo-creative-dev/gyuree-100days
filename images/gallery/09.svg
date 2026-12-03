@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<defs><radialGradient id="g" cx=".3" cy=".22" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="900" fill="#F7E1E1"/>
+<rect width="1200" height="900" fill="url(#g)"/>
+<circle cx="600" cy="423" r="279" fill="#EFC4C6" opacity=".45"/>
+<rect x="441" y="370" width="318.1" height="222.6" rx="21.2" fill="#DB979C"/>
+<rect x="414.5" y="295.8" width="371.1" height="79.5" rx="21.2" fill="#DB979C"/>
+<rect x="573.5" y="295.8" width="53" height="296.9" fill="#fff"/>
+<ellipse cx="541.7" cy="264" rx="63.6" ry="31.8" fill="none" stroke="#fff" stroke-width="26.5" transform="rotate(20 541.7 264)"/>
+<ellipse cx="658.3" cy="264" rx="63.6" ry="31.8" fill="none" stroke="#fff" stroke-width="26.5" transform="rotate(-20 658.3 264)"/>
+<text x="600" y="836" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="8" fill="#DB979C" opacity=".8">PHOTO 09</text>
+</svg>
