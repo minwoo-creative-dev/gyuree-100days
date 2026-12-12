@@ -1,96 +1,169 @@
-/* ==========================================================
-   초대장 내용 설정 파일
-   ----------------------------------------------------------
-   - 따옴표("...") 안의 글자만 바꾸면 초대장에 그대로 반영돼요.
-   - 따옴표, 쉼표(,), 괄호는 지우지 않도록 주의해 주세요.
-   - 카톡 미리보기 문구는 index.html 맨 위에서 따로 수정해요.
-   ========================================================== */
+/* 이 파일은 초대장 편집기가 자동으로 저장해요. 편집기('편집기 열기.command')로 수정하는 걸 추천해요. */
 window.INVITE = {
-
-  // 아이
-  baby: {
-    name: "하루",           // 초대장에 크게 들어가는 이름
-    englishName: "Haru",    // 인트로 영문 문구 → Haru's First Birthday
+  "style": {
+    "accent": "#E0896E",
+    "background": "#FFFDF9",
+    "text": "#4A3E35",
+    "titleFont": "Gowun Batang",
+    "bodyFont": "Gowun Dodum",
+    "englishFont": "Fraunces",
+    "textSize": 1,
+    "spacing": "normal",
+    "design": "soft"
   },
-
-  // 부모님 (relation 은 "아들" 또는 "딸")
-  parents: { dad: "김민준", mom: "이서연", relation: "딸" },
-
-  // 일시
-  event: {
-    dateText: "2027년 1월 16일 토요일",
-    timeText: "낮 12시",
-  },
-
-  // 초대 메시지 — 따옴표 하나가 문단 하나, 줄바꿈은 \n
-  greeting: {
-    title: "소중한 분들을 초대합니다",
-    message: [
-      "작고 여린 손으로 세상을 만난 지\n어느덧 일 년이 되었습니다.",
-      "그동안 따뜻한 사랑으로 지켜봐 주신\n고마운 분들을 모시고\n하루의 첫 생일을 함께 축하하려 합니다.",
-      "귀한 걸음 하시어\n자리를 빛내 주시면 감사하겠습니다.",
-    ],
-  },
-
-  // 장소
-  venue: {
-    name: "OO호텔",
-    hall: "2층 가든홀",
-    address: "서울특별시 OO구 OO로 123",
-    tel: "02-000-0000",     // 없으면 "" 로 비워두세요
-
-    // 내비 연결용 좌표 (위도 lat / 경도 lng)
-    lat: 37.5666,
-    lng: 126.9784,
-
-    // 네이버지도 앱이 없거나 PC일 때 열 주소 (네이버 지도의 '공유' 링크). 비우면 장소명으로 검색
-    naverWebUrl: "",
-  },
-
-  // 교통 안내 — type 은 subway / bus / car / parking 중 하나
-  transport: [
-    { type: "subway",  title: "지하철", lines: ["O호선 OO역 3번 출구에서 도보 3분"] },
-    { type: "bus",     title: "버스",   lines: ["OO정류장 하차", "간선 000 · 지선 0000"] },
-    { type: "parking", title: "주차",   lines: ["호텔 지하 주차장 2시간 무료", "안내데스크에서 차량 등록해 주세요"] },
+  "sections": [
+    {
+      "id": "location",
+      "show": true
+    },
+    {
+      "id": "gallery",
+      "show": true
+    },
+    {
+      "id": "closing",
+      "show": true
+    }
   ],
-
-  // 인트로 배경 — 영상이 있으면 video 에 경로를 넣으세요 (영상이 사진보다 우선)
-  intro: {
-    video: "",              // 예: "videos/intro.mp4"
-    images: [
-      "images/intro/intro-1.svg",
-      "images/intro/intro-2.svg",
-      "images/intro/intro-3.svg",
+  "intro": {
+    "layout": "bottom-light",
+    "showTop": true,
+    "numeral": "",
+    "kicker": "",
+    "english": "초대합니다",
+    "title": "최규리 100일 기념 식사",
+    "topShade": 40,
+    "slideSeconds": 3,
+    "video": "",
+    "poster": "",
+    "images": [
+      "images/intro/intro-1213-014519-8aa2.jpg"
     ],
+    "sizes": {
+      "num": 85,
+      "kicker": 150,
+      "en": 100,
+      "title": 100,
+      "meta": 100
+    },
+    "useGallery": true
   },
-
-  // 약도 이미지
-  mapImage: "images/map.svg",
-
-  // 갤러리
-  galleryTitle: "하루의 열두 달",
-  galleryInitialCount: 9,   // 처음에 보여줄 사진 수 (나머지는 '사진 더보기'로 펼침)
-  gallery: [
-    "images/gallery/01.svg",
-    "images/gallery/02.svg",
-    "images/gallery/03.svg",
-    "images/gallery/04.svg",
-    "images/gallery/05.svg",
-    "images/gallery/06.svg",
-    "images/gallery/07.svg",
-    "images/gallery/08.svg",
-    "images/gallery/09.svg",
-    "images/gallery/10.svg",
-    "images/gallery/11.svg",
-    "images/gallery/12.svg",
-  ],
-
-  // 마지막 인사
-  closing: {
-    message: "따뜻한 마음으로 축복해 주시는\n모든 분께 감사드립니다.",
+  "event": {
+    "dateText": "2026년 12월 27일 일요일",
+    "timeText": "오전 11시 30분"
   },
-
-  // 카카오내비 연결용 JavaScript 키 (developers.kakao.com 에서 무료 발급)
-  // 비워두면 버튼이 '카카오맵' 길찾기로 연결돼요.
-  kakaoJsKey: "",
+  "location": {
+    "eyebrow": "LOCATION",
+    "title": "오시는 길",
+    "name": "단미그린비 (한식당)",
+    "hall": "",
+    "address": "서울 강남구 밤고개로14길 13-50",
+    "tel": "02-445-2100",
+    "lat": 37.479288,
+    "lng": 127.102641,
+    "naverWebUrl": "https://naver.me/xZVbAJPW",
+    "showMap": true,
+    "mapImage": "images/map.svg",
+    "showNav": true,
+    "transport": [],
+    "sizes": {
+      "eyebrow": 100,
+      "title": 100,
+      "name": 100,
+      "info": 100,
+      "transport": 100
+    }
+  },
+  "gallery": {
+    "eyebrow": "GALLERY",
+    "title": "규리의 100일 인생",
+    "columns": 3,
+    "ratio": "square",
+    "initialCount": 9,
+    "photos": [
+      {
+        "src": "images/gallery/gallery-1213-005438-72fe.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005438-72fe.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005438-49df.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005438-49df.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005438-219a.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005438-219a.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005438-2e03.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005438-2e03.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005439-903a.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005439-903a.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005439-3bee.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005439-3bee.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005439-506d.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005439-506d.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005439-f7a4.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005439-f7a4.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005440-a593.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005440-a593.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005440-1e02.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005440-1e02.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005440-d079.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005440-d079.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005440-4cfd.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005440-4cfd.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005441-4bf9.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005441-4bf9.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005441-bcc1.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005441-bcc1.jpg"
+      },
+      {
+        "src": "images/gallery/gallery-1213-005441-44fc.jpg",
+        "thumb": "images/gallery/thumbs/gallery-1213-005441-44fc.jpg"
+      }
+    ],
+    "sizes": {
+      "eyebrow": 100,
+      "title": 100
+    }
+  },
+  "closing": {
+    "message": "항상 사랑으로 바라봐주시는\n부모님들께 감사드립니다.",
+    "sign": "최민우 · 권나영 드림",
+    "showShare": true,
+    "shareLabel": "초대장 링크 복사",
+    "footer": "Gyuree's 100 Days",
+    "sizes": {
+      "msg": 100,
+      "sign": 100,
+      "btn": 100,
+      "foot": 100
+    }
+  },
+  "share": {
+    "title": "규리의 100일 기념 식사에 초대합니다.",
+    "description": "2026년 12월 27일 일요일, 오전 11시 30분",
+    "image": ""
+  },
+  "kakaoJsKey": ""
 };

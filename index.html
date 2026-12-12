@@ -4,121 +4,103 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-  <!-- ▼ 카카오톡·문자로 링크를 보낼 때 보이는 미리보기 (이 부분은 config.js가 아니라 여기서 직접 수정) -->
-  <title>하루의 첫 번째 생일에 초대합니다</title>
-  <meta name="description" content="2027년 1월 16일 토요일 낮 12시 · OO호텔 2층 가든홀">
+  <!-- SHARE:START (편집기가 자동으로 고쳐요) -->
+  <title>규리의 100일 기념 식사에 초대합니다.</title>
+  <meta name="description" content="2026년 12월 27일 일요일, 오전 11시 30분">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="하루의 첫 번째 생일에 초대합니다">
-  <meta property="og:description" content="2027년 1월 16일 토요일 낮 12시 · OO호텔 2층 가든홀">
-  <!-- <meta property="og:image" content="https://(배포 주소)/images/og.jpg"> -->
-  <!-- ▲ 여기까지 -->
+  <meta property="og:title" content="규리의 100일 기념 식사에 초대합니다.">
+  <meta property="og:description" content="2026년 12월 27일 일요일, 오전 11시 30분">
+  <!-- SHARE:END -->
 
   <meta name="theme-color" content="#FFFDF9">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap">
+  <link id="fontLink" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <main class="page">
 
-  <!-- ───────── 1. 인트로 ───────── -->
-  <section class="hero" id="intro">
+  <!-- ───────── 인트로 ───────── -->
+  <section class="hero" id="intro" data-layout="bottom-light">
     <div class="hero-media" id="heroMedia"></div>
-    <div class="hero-shade"></div>
+    <div class="hero-shade" data-edit="intro.images"></div>
 
-    <div class="hero-top">
-      <p class="hero-num">1<sup>st</sup></p>
-      <p class="hero-kicker">BIRTHDAY</p>
+    <div class="hero-top" data-edit="intro.numeral">
+      <p class="hero-num" id="heroNum"></p>
+      <p class="hero-kicker" data-text="intro.kicker"></p>
     </div>
 
     <div class="hero-bottom">
-      <p class="hero-en"><span data-text="baby.englishName"></span>'s First Birthday</p>
-      <h1 class="hero-title"><span data-text="baby.name"></span>의 첫 번째 생일</h1>
-      <p class="hero-meta">
-        <span class="dot"></span>
-        <span data-text="event.dateText"></span> <span data-text="event.timeText"></span><br>
-        <span data-text="venue.name"></span> <span data-text="venue.hall"></span>
-      </p>
+      <div class="hero-copy">
+        <p class="hero-en" data-text="intro.english" data-hide-empty></p>
+        <h1 class="hero-title" data-text="intro.title"></h1>
+        <p class="hero-meta">
+          <span class="dot"></span>
+          <span data-text="event.dateText"></span> <span data-text="event.timeText"></span><br>
+          <span data-text="location.name"></span> <span data-text="location.hall"></span>
+        </p>
+      </div>
     </div>
 
-    <a class="hero-cue" href="#greeting" aria-label="아래로 스크롤"><span>SCROLL</span><i></i></a>
+    <a class="hero-cue" href="#location" aria-label="아래로 스크롤"><span>SCROLL</span><i></i></a>
   </section>
 
-  <!-- ───────── 초대 메시지 ───────── -->
-  <section class="section greeting" id="greeting">
-    <svg class="ornament reveal" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
-      <path d="M20 4c1.2 7.6 4.4 10.8 12 12-7.6 1.2-10.8 4.4-12 12-1.2-7.6-4.4-10.8-12-12 7.6-1.2 10.8-4.4 12-12z"/>
-      <path d="M32 26c.5 3 1.8 4.3 4.8 4.8-3 .5-4.3 1.8-4.8 4.8-.5-3-1.8-4.3-4.8-4.8 3-.5 4.3-1.8 4.8-4.8z" opacity=".5"/>
-    </svg>
-    <p class="eyebrow reveal">INVITATION</p>
-    <h2 class="title reveal" data-text="greeting.title"></h2>
-    <div class="message reveal" id="message"></div>
-    <p class="parents reveal">
-      <span data-text="parents.dad"></span><span class="sep">·</span><span data-text="parents.mom"></span><span class="of">의 <span data-text="parents.relation"></span></span>
-      <strong data-text="baby.name"></strong>
-    </p>
-  </section>
-
-  <!-- ───────── 2. 장소 안내 ───────── -->
-  <section class="section section--cream location" id="location">
-    <p class="eyebrow reveal">LOCATION</p>
-    <h2 class="title reveal">오시는 길</h2>
+  <!-- ───────── 오시는 길 ───────── -->
+  <section class="section location" id="location">
+    <p class="eyebrow reveal" data-text="location.eyebrow" data-hide-empty></p>
+    <h2 class="title reveal" data-text="location.title"></h2>
 
     <div class="venue reveal">
-      <p class="venue-name" data-text="venue.name"></p>
-      <p class="venue-hall" data-text="venue.hall"></p>
+      <p class="venue-name" data-text="location.name"></p>
+      <p class="venue-hall" data-text="location.hall" data-hide-empty></p>
       <p class="venue-when"><span data-text="event.dateText"></span> <span data-text="event.timeText"></span></p>
       <div class="venue-addr">
-        <span data-text="venue.address"></span>
+        <span data-text="location.address"></span>
         <button class="chip" type="button" data-copy="address">
           <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
           복사
         </button>
       </div>
-      <a class="venue-tel" id="venueTel">
+      <a class="venue-tel" id="venueTel" data-hide-wrap>
         <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-        <span data-text="venue.tel"></span>
+        <span data-text="location.tel" data-hide-empty></span>
       </a>
     </div>
 
-    <button class="map-card reveal" type="button" id="mapCard" aria-label="약도 크게 보기">
-      <img id="mapImg" alt="약도" width="720" height="540">
+    <button class="map-card reveal" type="button" id="mapCard" data-edit="location.mapImage" aria-label="약도 크게 보기">
+      <img id="mapImg" alt="약도" width="1100" height="899">
       <span class="map-zoom" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg>
       </span>
     </button>
 
-    <div class="navs reveal">
+    <div class="navs reveal" id="navs" data-edit="location.showNav">
+      <!-- 앱 아이콘: images/apps (앱스토어 공식 아이콘). 카카오는 키가 있으면 카카오내비, 없으면 카카오맵 아이콘으로 바뀌어요 -->
       <button class="nav-btn" type="button" data-nav="kakao">
-        <span class="nav-ico nav-ico--kakao" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 3l7.2 17.4a.6.6 0 0 1-.83.75L12 17.9l-6.37 3.25a.6.6 0 0 1-.83-.75z" fill="#3A2E1F"/></svg>
-        </span>
-        <span id="kakaoLabel">카카오내비</span>
+        <img class="nav-ico" id="kakaoIcon" src="images/apps/kakaomap.png" alt="" width="34" height="34">
+        <span id="kakaoLabel">카카오맵</span>
       </button>
       <button class="nav-btn" type="button" data-nav="tmap">
-        <span class="nav-ico nav-ico--tmap" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5.5 5.5h13v3.4h-4.8V19h-3.4V8.9H5.5z" fill="#fff"/></svg>
-        </span>
+        <img class="nav-ico" src="images/apps/tmap.png" alt="" width="34" height="34">
         <span>티맵</span>
       </button>
       <button class="nav-btn" type="button" data-nav="naver">
-        <span class="nav-ico nav-ico--naver" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 2.5a7 7 0 0 0-7 7c0 5 7 12 7 12s7-7 7-12a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z" fill="#fff"/></svg>
-        </span>
+        <img class="nav-ico" src="images/apps/navermap.png" alt="" width="34" height="34">
         <span>네이버지도</span>
       </button>
     </div>
 
-    <div class="transport reveal" id="transport"></div>
+    <div class="transport reveal" id="transport" data-edit="location.transport"></div>
   </section>
 
-  <!-- ───────── 3. 갤러리 ───────── -->
+  <!-- ───────── 갤러리 ───────── -->
   <section class="section gallery" id="gallery">
-    <p class="eyebrow reveal">GALLERY</p>
-    <h2 class="title reveal" data-text="galleryTitle"></h2>
-    <div class="grid reveal" id="grid"></div>
+    <p class="eyebrow reveal" data-text="gallery.eyebrow" data-hide-empty></p>
+    <h2 class="title reveal" data-text="gallery.title"></h2>
+    <div class="grid reveal" id="grid" data-edit="gallery.photos"></div>
     <button class="more-btn" type="button" id="moreBtn" hidden>
       사진 더보기
       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
@@ -126,19 +108,17 @@
   </section>
 
   <!-- ───────── 마무리 ───────── -->
-  <section class="closing" id="closing">
-    <svg class="ornament ornament--sm reveal" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+  <section class="section closing" id="closing">
+    <svg class="ornament reveal" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
       <path d="M20 4c1.2 7.6 4.4 10.8 12 12-7.6 1.2-10.8 4.4-12 12-1.2-7.6-4.4-10.8-12-12 7.6-1.2 10.8-4.4 12-12z"/>
     </svg>
-    <p class="closing-msg reveal" id="closingMsg"></p>
-    <p class="closing-sign reveal">
-      <span data-text="parents.dad"></span> · <span data-text="parents.mom"></span> 드림
-    </p>
-    <button class="share-btn reveal" type="button" data-copy="link">
+    <p class="closing-msg reveal" data-text="closing.message" data-lines></p>
+    <p class="closing-sign reveal" data-text="closing.sign" data-hide-empty></p>
+    <button class="share-btn reveal" type="button" id="shareBtn" data-copy="link" data-edit="closing.shareLabel">
       <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
-      초대장 링크 복사
+      <span data-text="closing.shareLabel"></span>
     </button>
-    <p class="foot" id="foot"></p>
+    <p class="foot" data-text="closing.footer" data-hide-empty></p>
   </section>
 </main>
 
