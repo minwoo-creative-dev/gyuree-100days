@@ -163,7 +163,7 @@ window.INVITE = {
   "share": {
     "title": "규리의 100일 기념 식사에 초대합니다.",
     "description": "2026년 12월 27일 일요일, 오전 11시 30분",
-    "image": "images/share/share-1213-015038-f478.jpg"
+    "image": "images/share/og-gyuree-100days.jpg"
   },
   "kakaoJsKey": ""
 };
