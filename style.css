@@ -449,20 +449,7 @@ a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transpar
   transition: transform .6s var(--ease);
 }
 .thumb:active img { transform: scale(1.04); }
-.thumb.is-hidden { display: none; }
-.thumb.pop { animation: pop .6s var(--ease) both; }
-@keyframes pop { from { opacity: 0; transform: scale(.94); } }
 
-.more-btn {
-  display: inline-flex; align-items: center; gap: 6px;
-  height: 44px;
-  margin-top: 20px;
-  padding: 0 22px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  font-size: calc(14px * var(--fs));
-  color: var(--ink-soft);
-}
 
 /* ==========================================================
    마무리
@@ -690,7 +677,6 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 /* 갤러리: 화면 끝까지 꽉 차게 */
 [data-design="simple"] .grid { gap: 2px; margin: 32px calc(var(--gutter) * -1) 0; }
 [data-design="simple"] .thumb { border-radius: 0; }
-[data-design="simple"] .more-btn { border-radius: 4px; }
 
 /* 마무리 */
 [data-design="simple"] .closing-msg { font-size: calc(16px * var(--fs) * var(--t-msg, 1)); line-height: 1.95; }

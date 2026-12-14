@@ -252,13 +252,12 @@
   }
 
   /* ---------- 갤러리 ---------- */
+  // 등록된 사진을 모두 보여줘요 (더보기 버튼 없음)
   let photos = [];
-  let galleryOpen = false;
   function renderGallery(g) {
     const grid = $('#grid');
     grid.style.setProperty('--gal-cols', String(Number(g.columns) || 3));
     grid.style.setProperty('--thumb-ratio', g.ratio === 'portrait' ? '3 / 4' : '1');
-    const initial = Math.max(1, Number(g.initialCount) || 9);
     if (changed('gallery', g.photos)) {
       photos = (g.photos || []).map((p) => (typeof p === 'string' ? { src: p } : p)).filter((p) => p && p.src);
       grid.textContent = '';
@@ -277,8 +276,6 @@
         grid.appendChild(b);
       });
     }
-    $$('.thumb', grid).forEach((t, i) => t.classList.toggle('is-hidden', !galleryOpen && i >= initial));
-    $('#moreBtn').hidden = galleryOpen || photos.length <= initial;
   }
 
   /* ---------- 카카오 SDK (키가 있을 때만) ---------- */
@@ -430,15 +427,6 @@
   $('#grid').addEventListener('click', (e) => {
     const b = e.target.closest('.thumb');
     if (b) LB.open(photos, Number(b.dataset.index));
-  });
-  $('#moreBtn').addEventListener('click', () => {
-    galleryOpen = true;
-    $$('.thumb.is-hidden', $('#grid')).forEach((t, k) => {
-      t.classList.remove('is-hidden');
-      t.style.animationDelay = `${k * 50}ms`;
-      t.classList.add('pop');
-    });
-    $('#moreBtn').hidden = true;
   });
   $('#mapCard').addEventListener('click', () => {
     const src = (C.location || {}).mapImage;
